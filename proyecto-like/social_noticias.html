@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Digital - Noticias</title>
+  <link rel="stylesheet" href="css/estilos.css" />
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="brand">Digital</div>
+    <nav class="nav" id="mainNav">
+      <ul class="nav-list">
+        <li class="nav-item"><a class="nav-btn" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-btn" href="social_media.html">Media</a></li>
+        <li class="nav-item"><a class="nav-btn" href="social_comentario.html">Comentarios</a></li>
+        <li class="nav-item dropdown" data-dropdown>
+          <button class="nav-btn dropdown-toggle" aria-expanded="false">Social ▾</button>
+          <div class="drop" aria-hidden="true">
+            <a href="social_media.html">Media</a>
+            <a href="social_comentario.html">Comentarios</a>
+            <a href="social_noticias.html">Noticias</a>
+          </div>
+        </li>
+      </ul>
+    </nav>
+
+    <button class="hamburger" id="hamb" aria-label="Abrir menú móvil" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <nav class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <a href="index.html">Inicio</a>
+    <a href="social_media.html">Media</a>
+    <a href="social_comentario.html">Comentarios</a>
+  </nav>
+
+  <main class="container news-page">
+    <section class="page-header">
+      <p class="eyebrow">Radar Digital</p>
+      <h1>Noticias curadas para creadores</h1>
+      <p class="lead">Seleccionamos tres historias clave sobre tecnología, cultura y comunidades híbridas. Reacciona con un like si quieres guardar el artículo en tu panel.</p>
+    </section>
+
+    <section class="news-grid">
+      <article class="news-card">
+        <div class="news-meta">
+          <span class="tag">Tendencias</span>
+          <span class="time">hace 30 min</span>
+        </div>
+        <h3>Laboratorios remotos abren acceso global</h3>
+        <p>Universidades latinoamericanas inauguran laboratorios XR en la nube para que los estudiantes experimente prototipos sin hardware dedicado.</p>
+        <div class="meta">
+          <button class="like-btn" data-id="news-1" aria-pressed="false">
+            <svg class="heart" viewBox="0 0 24 24" width="18" height="18"><path d="M12 21s-7-4.6-9-7.2C-1 9.8 4 4 8 6c1.8.9 3 3 4 3s2.2-2.1 4-3c4-2 9 3.8 5 7.8C19 16.4 12 21 12 21z" fill="currentColor"/></svg>
+            <span class="count">0</span>
+          </button>
+        </div>
+      </article>
+
+      <article class="news-card">
+        <div class="news-meta">
+          <span class="tag">Cultura</span>
+          <span class="time">hace 2 h</span>
+        </div>
+        <h3>Festival de diseño híbrido llega a Rosario</h3>
+        <p>El evento combinará talleres presenciales con transmisiones inmersivas; el line-up incluye a 12 estudios independientes que compartieron sus workflows.</p>
+        <div class="meta">
+          <button class="like-btn" data-id="news-2" aria-pressed="false">
+            <svg class="heart" viewBox="0 0 24 24" width="18" height="18"><path d="M12 21s-7-4.6-9-7.2C-1 9.8 4 4 8 6c1.8.9 3 3 4 3s2.2-2.1 4-3c4-2 9 3.8 5 7.8C19 16.4 12 21 12 21z" fill="currentColor"/></svg>
+            <span class="count">0</span>
+          </button>
+        </div>
+      </article>
+
+      <article class="news-card">
+        <div class="news-meta">
+          <span class="tag">Comunidad</span>
+          <span class="time">ayer</span>
+        </div>
+        <h3>Clubes maker lanzan membresía compartida</h3>
+        <p>Espacios colaborativos de Córdoba y Mendoza firmaron un acuerdo para que los socios accedan a herramientas y mentorías en ambas sedes.</p>
+        <div class="meta">
+          <button class="like-btn" data-id="news-3" aria-pressed="false">
+            <svg class="heart" viewBox="0 0 24 24" width="18" height="18"><path d="M12 21s-7-4.6-9-7.2C-1 9.8 4 4 8 6c1.8.9 3 3 4 3s2.2-2.1 4-3c4-2 9 3.8 5 7.8C19 16.4 12 21 12 21z" fill="currentColor"/></svg>
+            <span class="count">0</span>
+          </button>
+        </div>
+      </article>
+    </section>
+
+    <a class="btn ghost" href="index.html">Volver</a>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Digital - Inicio</title>
+  <link rel="stylesheet" href="css/estilos.css" />
+</head>
+<body>
+
+  <!-- HEADER / NAV -->
+  <header class="topbar">
+    <div class="brand">Digital</div>
+
+    <!-- NAV DESKTOP -->
+    <nav class="nav" id="mainNav" role="navigation" aria-label="Main navigation">
+      <ul class="nav-list">
+        <li class="nav-item"><a class="nav-btn" href="social_media.html">Media</a></li>
+        <li class="nav-item"><a class="nav-btn" href="social_comentario.html">Comentarios</a></li>
+        <li class="nav-item"><a class="nav-btn" href="social_noticias.html">Noticias</a></li>
+
+        <li class="nav-item dropdown">
+          <button class="nav-btn dropdown-toggle" aria-expanded="false" aria-controls="socialMenu">Social ▾</button>
+          <div class="drop" id="socialMenu" role="menu" aria-hidden="true">
+            <a role="menuitem" href="social_media.html">Media</a>
+            <a role="menuitem" href="social_comentario.html">Comentarios</a>
+            <a role="menuitem" href="social_noticias.html">Noticias</a>
+          </div>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- HAMBURGER (único, consistente con script.js que usa id="hamb") -->
+    <button class="hamburger" id="hamb" aria-label="Abrir menú móvil" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Mobile menu (same id used in script.js: mobileMenu) -->
+  <nav class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <a href="social_media.html">Media</a>
+    <a href="social_comentario.html">Comentarios</a>
+    <a href="social_noticias.html">Noticias</a>
+  </nav>
+
+  <!-- MAIN -->
+  <main class="container">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Novedades 2025</p>
+        <h1>Conecta, reacciona y crea desde Digital</h1>
+        <p class="lead">Explora contenidos multimedia, responde a conversaciones en directo y mantente al día con las noticias favoritas de tu comunidad.</p>
+
+        <div class="cta vertical">
+          <a class="btn" href="social_media.html">Explorar Media</a>
+          <a class="btn ghost" href="social_noticias.html">Ver Noticias</a>
+          <a class="btn outline" href="social_comentario.html">Leer Comentarios</a>
+        </div>
+
+        <div class="stat-grid">
+          <div class="stat">
+            <span class="stat-value">24</span>
+            <span class="stat-label">historias activas</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">312</span>
+            <span class="stat-label">likes esta semana</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">9</span>
+            <span class="stat-label">noticias destacadas</span>
+          </div>
+        </div>
+      </div>
+
+
+
+    <section class="features">
+      <article class="card">
+        <h3>Media</h3>
+        <p>Videos, imágenes y audios — con likes.</p>
+      </article>
+
+      <article class="card">
+        <h3>Comentarios</h3>
+        <p>Hilos públicos con likes por comentario.</p>
+      </article>
+
+      <article class="card">
+        <h3>Noticias</h3>
+        <p>Noticias con opción de reaccionar (like).</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <small>&copy; 2025 Digital - Demo local</small>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

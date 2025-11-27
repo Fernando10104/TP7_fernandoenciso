@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Digital - Comentarios</title>
+  <link rel="stylesheet" href="css/estilos.css" />
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="brand">Digital</div>
+    <nav class="nav" id="mainNav">
+      <ul class="nav-list">
+        <li class="nav-item"><a class="nav-btn" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-btn" href="social_media.html">Media</a></li>
+        <li class="nav-item"><a class="nav-btn" href="social_noticias.html">Noticias</a></li>
+        <li class="nav-item dropdown" data-dropdown>
+          <button class="nav-btn dropdown-toggle" aria-expanded="false">Social ▾</button>
+          <div class="drop" aria-hidden="true">
+            <a href="social_media.html">Media</a>
+            <a href="social_comentario.html">Comentarios</a>
+            <a href="social_noticias.html">Noticias</a>
+          </div>
+        </li>
+      </ul>
+    </nav>
+
+    <button class="hamburger" id="hamb" aria-label="Abrir menú móvil" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <nav class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <a href="index.html">Inicio</a>
+    <a href="social_media.html">Media</a>
+    <a href="social_noticias.html">Noticias</a>
+  </nav>
+
+  <main class="container">
+    <section class="page-header">
+      <p class="eyebrow">Foro abierto</p>
+      <h1>Conversaciones del día</h1>
+      <p class="lead">Descubre qué está comentando la comunidad. Los likes se guardan por sesión para que pruebes libremente.</p>
+    </section>
+
+    <section class="discussion">
+      <div class="discussion-head">
+        <div>
+          <h2>Hilos destacados</h2>
+          <p>Ideas, feedback y recursos compartidos hace pocos minutos.</p>
+        </div>
+        <span class="badge live">En vivo</span>
+      </div>
+
+      <div class="comment-grid">
+        <article class="comment-card">
+          <div class="comment-head">
+            <div class="avatar" aria-hidden="true">LM</div>
+            <div class="comment-info">
+              <strong>Lucía Méndez</strong>
+              <span class="role">Productora de contenido</span>
+            </div>
+            <span class="time">hace 15 min</span>
+          </div>
+          <p class="comment-body">Estoy probando la sección de Media con clips cortos. Sería genial poder fijar el video más votado en la parte superior.</p>
+          <div class="comment-footer">
+            <span class="tag">Media</span>
+            <button class="like-btn small" data-id="comment-1" aria-pressed="false">
+              <svg class="heart" viewBox="0 0 24 24" width="16" height="16"><path d="M12 21s-7-4.6-9-7.2C-1 9.8 4 4 8 6c1.8.9 3 3 4 3s2.2-2.1 4-3c4-2 9 3.8 5 7.8C19 16.4 12 21 12 21z" fill="currentColor"/></svg>
+              <span class="count">0</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="comment-card">
+          <div class="comment-head">
+            <div class="avatar" aria-hidden="true">DM</div>
+            <div class="comment-info">
+              <strong>Diego Morales</strong>
+              <span class="role">Frontend lead</span>
+            </div>
+            <span class="time">hace 1 h</span>
+          </div>
+          <p class="comment-body">La vista de Comentarios quedó impecable, pero recomendaría agregar paginación para no cargar más de 10 hilos a la vez. ¿Qué opinan?</p>
+          <div class="comment-footer">
+            <span class="tag">UX</span>
+            <button class="like-btn small" data-id="comment-2" aria-pressed="false">
+              <svg class="heart" viewBox="0 0 24 24" width="16" height="16"><path d="M12 21s-7-4.6-9-7.2C-1 9.8 4 4 8 6c1.8.9 3 3 4 3s2.2-2.1 4-3c4-2 9 3.8 5 7.8C19 16.4 12 21 12 21z" fill="currentColor"/></svg>
+              <span class="count">0</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="comment-card">
+          <div class="comment-head">
+            <div class="avatar" aria-hidden="true">AR</div>
+            <div class="comment-info">
+              <strong>Alejandra Ruiz</strong>
+              <span class="role">Periodista digital</span>
+            </div>
+            <span class="time">hace 3 h</span>
+          </div>
+          <p class="comment-body">Las notas de Noticias se leen muy bien. ¿Podríamos sumar un resumen audible para cada artículo importante?</p>
+          <div class="comment-footer">
+            <span class="tag">Noticias</span>
+            <button class="like-btn small" data-id="comment-3" aria-pressed="false">
+              <svg class="heart" viewBox="0 0 24 24" width="16" height="16"><path d="M12 21s-7-4.6-9-7.2C-1 9.8 4 4 8 6c1.8.9 3 3 4 3s2.2-2.1 4-3c4-2 9 3.8 5 7.8C19 16.4 12 21 12 21z" fill="currentColor"/></svg>
+              <span class="count">0</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="comment-card">
+          <div class="comment-head">
+            <div class="avatar" aria-hidden="true">SB</div>
+            <div class="comment-info">
+              <strong>Sergio Bautista</strong>
+              <span class="role">DevOps</span>
+            </div>
+            <span class="time">ayer</span>
+          </div>
+          <p class="comment-body">Guardé un preset en sessionStorage para los likes de testing. Si quieren resetearlo, basta con limpiar la pestaña y todo vuelve a cero.</p>
+          <div class="comment-footer">
+            <span class="tag">Tips</span>
+            <button class="like-btn small" data-id="comment-4" aria-pressed="false">
+              <svg class="heart" viewBox="0 0 24 24" width="16" height="16"><path d="M12 21s-7-4.6-9-7.2C-1 9.8 4 4 8 6c1.8.9 3 3 4 3s2.2-2.1 4-3c4-2 9 3.8 5 7.8C19 16.4 12 21 12 21z" fill="currentColor"/></svg>
+              <span class="count">0</span>
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <a class="btn ghost" href="index.html">Volver</a>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
